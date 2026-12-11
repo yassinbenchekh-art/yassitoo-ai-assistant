@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yassitoo AI Assistant — Private Creator Tool (In Development)</title>
-  <meta name="description" content="Yassitoo AI Assistant is a private creator tool in development for Yassitoo_ and BloodSportDK. First integration: read-only TikTok access in Sandbox mode.">
+  <meta name="description" content="Yassitoo AI Assistant is a private creator tool in development for Yassitoo_ and BloodSportDK, with read-only TikTok (Sandbox) and Twitch integrations.">
   <meta name="theme-color" content="#07080c">
   <meta property="og:title" content="Yassitoo AI Assistant">
   <meta property="og:description" content="A private creator tool in development for Yassitoo_ and BloodSportDK.">
@@ -41,15 +41,16 @@
           <h1>A private creator assistant for <span class="grad">Yassitoo_</span> and <span class="grad">BloodSportDK</span>.</h1>
           <p class="lead">
             Yassitoo AI Assistant is a personal tool being built by Yassin Benchekh to run the creator accounts
-            Yassitoo_ and BloodSportDK. The priority integration is <strong>read-only TikTok access in Sandbox mode</strong>:
-            account information, public videos and performance statistics, with AI-assisted insights from Claude.
+            Yassitoo_ and BloodSportDK. It uses <strong>read-only TikTok access in Sandbox mode</strong> and
+            <strong>read-only access to public Twitch channel data</strong>: account information, public videos, clips and
+            performance statistics, with AI-assisted insights from Claude.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#tiktok">See the TikTok integration</a>
             <a class="btn" href="privacy.html">Privacy Policy</a>
             <a class="btn" href="terms.html">Terms of Service</a>
           </div>
-          <p class="hero-note">Not a commercial product or public service. No accounts are connected yet. When integrations are ready, only the operator's own accounts, Yassitoo_ and BloodSportDK, will be connected.</p>
+          <p class="hero-note">Not a commercial product or public service. Only the operator's own accounts are connected: Yassitoo_ (primary) and BloodSportDK on TikTok, and the Yassitoo channel on Twitch.</p>
         </div>
 
         <div class="mock" role="img" aria-label="Illustrative concept of the planned TikTok statistics view. Not a real screenshot and contains no real data.">
@@ -75,17 +76,17 @@
     <section id="tiktok">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Priority integration · in development</p>
+          <p class="eyebrow">Priority integration · connected</p>
           <h2>TikTok, read-only, in Sandbox mode</h2>
           <p class="muted">TikTok is the priority integration. The integration uses TikTok's official login and API in <strong>Sandbox mode</strong>, which TikTok provides for testing. In Sandbox, only TikTok accounts the developer has added as test users can authorise the app.</p>
         </div>
 
         <div class="feature-panel">
           <div>
-            <h3>What the assistant will be able to read</h3>
-            <p class="muted" style="margin-top:0">Only after the account owner signs in with TikTok and approves access. Requested permissions:</p>
+            <h3>What the assistant reads</h3>
+            <p class="muted" style="margin-top:0">Only for accounts whose owner signed in with TikTok and approved access. Requested permissions:</p>
             <ul class="scope-list">
-              <li><code>user.info.basic</code>Account identifier, display name and profile picture</li>
+              <li><code>user.info.basic</code>Account identifier and display name</li>
               <li><code>user.info.profile</code>Username, bio, profile link and verification status</li>
               <li><code>user.info.stats</code>Follower, following, like and video counts</li>
               <li><code>video.list</code>The account's public videos and their statistics (such as views, likes, comments and shares)</li>
@@ -99,7 +100,7 @@
               <li>Read private videos, drafts or direct messages</li>
               <li>Read information about other people's accounts or viewers</li>
             </ul>
-            <p class="cannot"><strong>Disconnecting:</strong> once an account is connected, the account owner will be able to remove the assistant's access at any time in the TikTok app's settings for managing app permissions.</p>
+            <p class="cannot"><strong>Disconnecting:</strong> the account owner can remove the assistant's access at any time in the TikTok app's settings for managing app permissions.</p>
           </div>
         </div>
       </div>
@@ -119,11 +120,11 @@
             <thead><tr><th>Component</th><th>Status</th><th>Notes</th></tr></thead>
             <tbody>
               <tr><td>Information website</td><td><span class="tag done">Implemented</span></td><td>This site, its Privacy Policy and its Terms of Service, hosted on GitHub Pages.</td></tr>
-              <tr><td>TikTok (Sandbox, read-only)</td><td><span class="tag dev">In development</span></td><td>Will read account info, public videos and statistics for authorised test accounts only. No account is connected yet.</td></tr>
-              <tr><td>AI insights with Claude</td><td><span class="tag dev">In development</span></td><td>Summaries and suggestions from Claude, Anthropic's AI model, based on the operator's own account data and prompts.</td></tr>
-              <tr><td>Local data storage</td><td><span class="tag dev">In development</span></td><td>Designed to keep data on the operator's own computer. No server or online database is used.</td></tr>
+              <tr><td>TikTok (Sandbox, read-only)</td><td><span class="tag done">Implemented</span></td><td>Reads account info, public videos and statistics. Yassitoo_ (primary) and BloodSportDK are connected as Sandbox test accounts.</td></tr>
+              <tr><td>Twitch (read-only)</td><td><span class="tag done">Implemented</span></td><td>Reads public data about the Yassitoo channel with an app-only token: channel info, live status, past broadcasts and clips. No followers, subscribers or chat.</td></tr>
+              <tr><td>AI insights with Claude</td><td><span class="tag done">Implemented</span></td><td>Summaries and suggestions from Claude, Anthropic's AI model, based on the operator's own account data and prompts.</td></tr>
+              <tr><td>Local data storage</td><td><span class="tag done">Implemented</span></td><td>Data stays on the operator's own computer; credentials in Windows Credential Manager. No server or online database is used.</td></tr>
               <tr><td>TikTok production access</td><td><span class="tag planned">Planned</span></td><td>Would require TikTok app review before leaving Sandbox.</td></tr>
-              <tr><td>Twitch</td><td><span class="tag dev">Connection tested</span></td><td>Tested with an app-only token (public data only). The public channel profile and recent clips were retrieved successfully. Twitch features are not yet part of the assistant.</td></tr>
               <tr><td>YouTube, Instagram</td><td><span class="tag planned">Planned</span></td><td>Not started. Will use official APIs.</td></tr>
               <tr><td>OBS Studio, Discord</td><td><span class="tag planned">Planned</span></td><td>Not started. OBS control would run locally.</td></tr>
             </tbody>
@@ -139,7 +140,7 @@
         <article class="card">
           <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
           <h3>Stored locally</h3>
-          <p>The assistant is designed to keep TikTok data and access tokens on the operator's own computer, not on a server or in an online database.</p>
+          <p>The assistant keeps TikTok and Twitch data on the operator's own computer, and access tokens in Windows Credential Manager, not on a server or in an online database.</p>
         </article>
         <article class="card">
           <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg></div>
@@ -149,7 +150,7 @@
         <article class="card">
           <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div>
           <h3>Static website</h3>
-          <p>This website will be hosted on GitHub Pages. It uses no cookies, analytics or trackers, and it loads no third-party fonts or scripts.</p>
+          <p>This website is hosted on GitHub Pages. It uses no cookies, analytics or trackers, and it loads no third-party fonts or scripts.</p>
         </article>
       </div>
     </section>

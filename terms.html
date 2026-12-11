@@ -35,7 +35,7 @@
         <p class="muted" style="margin:0;max-width:44em">The terms that apply to Yassitoo AI Assistant and this website.</p>
         <div class="doc-meta">
           <span><b>Effective date:</b> 10 December 2026</span>
-          <span><b>Last updated:</b> 10 December 2026</span>
+          <span><b>Last updated:</b> 11 December 2026</span>
         </div>
       </div>
     </div>
@@ -48,7 +48,7 @@
           <li><a href="#service">The Assistant</a></li>
           <li><a href="#status">Development status</a></li>
           <li><a href="#access">Who may use it</a></li>
-          <li><a href="#tiktok">TikTok integration</a></li>
+          <li><a href="#tiktok">TikTok &amp; Twitch integrations</a></li>
           <li><a href="#platforms">Third-party services</a></li>
           <li><a href="#acceptable">Acceptable use</a></li>
           <li><a href="#ai">AI output from Claude</a></li>
@@ -71,15 +71,16 @@
 
         <section id="service">
           <h2>2. The Assistant</h2>
-          <p>The Assistant is a private tool I am building for my own creator accounts, <strong>Yassitoo_</strong> and <strong>BloodSportDK</strong>. It is designed to read those accounts' TikTok information, public videos and performance statistics. It uses Claude, an AI model by Anthropic, to give me insights and suggestions. It is free, not sold or licensed to anyone, and not offered as a public service.</p>
+          <p>The Assistant is a private tool I am building for my own creator accounts, <strong>Yassitoo_</strong> (my primary account) and <strong>BloodSportDK</strong>. It reads those accounts' TikTok information, public videos and performance statistics, and public data about my Yassitoo channel on Twitch. It uses Claude, an AI model by Anthropic, to give me insights and suggestions. It is free, not sold or licensed to anyone, and not offered as a public service.</p>
         </section>
 
         <section id="status">
           <h2>3. Development status</h2>
           <ul>
             <li><span class="tag done">Implemented</span> This information website.</li>
-            <li><span class="tag dev">In development</span> The read-only TikTok integration in Sandbox mode, AI insights using Claude, and local data storage.</li>
-            <li><span class="tag dev">Connection tested</span> Twitch: a read-only connection to the official Twitch API, using an app-only token for public data, has been tested successfully. Twitch features are not yet part of the Assistant.</li>
+            <li><span class="tag done">Implemented</span> The read-only TikTok integration in Sandbox mode, with Yassitoo_ and BloodSportDK connected.</li>
+            <li><span class="tag done">Implemented</span> The read-only Twitch integration for my Yassitoo channel, using an app-only token for public data.</li>
+            <li><span class="tag done">Implemented</span> AI insights using Claude, and local data storage on my own computer.</li>
             <li><span class="tag planned">Planned</span> Integrations with YouTube, Instagram, OBS Studio and Discord. These have not been started.</li>
           </ul>
           <p>Features may change, be delayed or never be released, and the project may be discontinued at any time.</p>
@@ -87,12 +88,14 @@
 
         <section id="access">
           <h2>4. Who may use the Assistant</h2>
-          <p>Only I use the Assistant. No accounts are connected to it yet, and only my own accounts will be connected. While the TikTok integration is in Sandbox mode, only TikTok accounts added as test users can authorise it.</p>
+          <p>Only I use the Assistant, and only my own accounts are connected to it. While the TikTok integration is in Sandbox mode, only TikTok accounts added as test users can authorise it.</p>
         </section>
 
         <section id="tiktok">
-          <h2>5. TikTok integration</h2>
-          <p>The TikTok integration is <strong>read-only</strong>. It will request only the permissions <code>user.info.basic</code>, <code>user.info.profile</code>, <code>user.info.stats</code> and <code>video.list</code>. It cannot post, edit, delete, comment, like, follow or send messages. TikTok data will be used only for my own insight and in line with TikTok's terms and developer policies. Details are in the <a href="privacy.html#tiktok">Privacy Policy</a>.</p>
+          <h2>5. TikTok and Twitch integrations</h2>
+          <p>The TikTok integration is <strong>read-only</strong>. It requests only the permissions <code>user.info.basic</code>, <code>user.info.profile</code>, <code>user.info.stats</code> and <code>video.list</code>. It cannot post, edit, delete, comment, like, follow or send messages. Details are in the <a href="privacy.html#tiktok">Privacy Policy</a>.</p>
+          <p>The Twitch integration is <strong>read-only</strong> and uses an app-only token that is not linked to anyone's Twitch login. It reads only public data about my own channel: profile, channel information, live status, past broadcasts, highlights, uploads and clips. It cannot change anything on Twitch, and it does not read followers, subscribers or chat. Details are in the <a href="privacy.html#twitch">Privacy Policy</a>.</p>
+          <p>Data from both platforms is used only for my own insight and in line with TikTok's and Twitch's terms and developer policies.</p>
         </section>
 
         <section id="platforms">
@@ -100,11 +103,11 @@
           <p>The Assistant and this website depend on services I do not control, each governed by its own terms:</p>
           <ul>
             <li><a href="https://www.tiktok.com/legal/terms-of-service" rel="noopener">TikTok Terms of Service</a></li>
-            <li><a href="https://www.twitch.tv/p/legal/terms-of-service/" rel="noopener">Twitch Terms of Service</a>, for the tested Twitch API connection</li>
+            <li><a href="https://www.twitch.tv/p/legal/terms-of-service/" rel="noopener">Twitch Terms of Service</a>, for the Twitch integration</li>
             <li><a href="https://www.anthropic.com/legal/consumer-terms" rel="noopener">Anthropic Consumer Terms</a>, which apply to my use of Claude</li>
             <li><a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service" rel="noopener">GitHub Terms of Service</a>, which apply to the hosting of this website</li>
           </ul>
-          <p>Changes to these services, such as API changes or the end of Sandbox access, may affect or end features. The Assistant is independent and is not affiliated with, endorsed by or sponsored by TikTok, Anthropic, GitHub, or any other platform mentioned on this website.</p>
+          <p>Changes to these services, such as API changes or the end of Sandbox access, may affect or end features. The Assistant is independent and is not affiliated with, endorsed by or sponsored by TikTok, Twitch, Anthropic, GitHub, or any other platform mentioned on this website.</p>
         </section>
 
         <section id="acceptable">
@@ -119,7 +122,7 @@
 
         <section id="content">
           <h2>9. Content and data</h2>
-          <p>All content on my TikTok accounts remains mine. How the Assistant handles data is described in the <a href="privacy.html">Privacy Policy</a>, which forms part of these Terms.</p>
+          <p>All content on my TikTok accounts and Twitch channel remains mine. Twitch clips remain subject to Twitch's terms. How the Assistant handles data is described in the <a href="privacy.html">Privacy Policy</a>, which forms part of these Terms.</p>
         </section>
 
         <section id="ip">
@@ -129,7 +132,7 @@
 
         <section id="ending">
           <h2>11. Disconnecting and ending the project</h2>
-          <p>Once my TikTok account is connected, I can remove the Assistant's access at any time in the TikTok app's settings for managing app permissions. Stored data is then deleted as described in the Privacy Policy. I may change or discontinue the Assistant or this website at any time.</p>
+          <p>I can disconnect a TikTok account at any time from the Assistant, which revokes its access, or in the TikTok app's settings for managing app permissions. I can remove the Twitch integration at any time, which revokes its token with Twitch. Stored data is then deleted as described in the Privacy Policy. I may change or discontinue the Assistant or this website at any time.</p>
         </section>
 
         <section id="disclaimers">

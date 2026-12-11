@@ -35,7 +35,7 @@
         <p class="muted" style="margin:0;max-width:46em">How Yassitoo AI Assistant handles personal data, with a clear distinction between what exists today and what is planned.</p>
         <div class="doc-meta">
           <span><b>Effective date:</b> 10 December 2026</span>
-          <span><b>Last updated:</b> 10 December 2026</span>
+          <span><b>Last updated:</b> 11 December 2026</span>
         </div>
       </div>
     </div>
@@ -47,8 +47,8 @@
           <li><a href="#about">About the assistant</a></li>
           <li><a href="#controller">Data controller</a></li>
           <li><a href="#whose">Whose data</a></li>
-          <li><a href="#tiktok">TikTok Sandbox data</a></li>
-          <li><a href="#twitch">Twitch test data</a></li>
+          <li><a href="#tiktok">TikTok data</a></li>
+          <li><a href="#twitch">Twitch data</a></li>
           <li><a href="#claude">Processing by Claude</a></li>
           <li><a href="#local">Local storage</a></li>
           <li><a href="#website">Website &amp; GitHub Pages</a></li>
@@ -67,21 +67,21 @@
       <article class="doc">
         <div class="draft-banner" role="note">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
-          <p><strong>Project in development.</strong> This policy describes how Yassitoo AI Assistant handles data today and how it is being designed to handle data. Items labelled <span class="tag done">In place</span> exist today. Items labelled <span class="tag dev">Planned</span> are intended but are <strong>not</strong> yet in place. The policy will be updated as features are completed.</p>
+          <p><strong>Project in development.</strong> This policy describes how Yassitoo AI Assistant handles data today. Items labelled <span class="tag done">In place</span> exist today. Items labelled <span class="tag planned">Planned</span> are intended but are <strong>not</strong> yet in place. The policy will be updated as features change.</p>
         </div>
 
         <section id="about">
           <h2>1. About the assistant</h2>
-          <p>Yassitoo AI Assistant (“the Assistant”) is a private tool that I, Yassin Benchekh, am building for my own creator accounts, <strong>Yassitoo_</strong> and <strong>BloodSportDK</strong>. It is not a commercial product or public service. No accounts are connected to the Assistant yet. Once integrations are ready, only my own accounts will be connected.</p>
+          <p>Yassitoo AI Assistant (“the Assistant”) is a private tool that I, Yassin Benchekh, am building for my own creator accounts, <strong>Yassitoo_</strong> (my primary account) and <strong>BloodSportDK</strong>. It is not a commercial product or public service. Only my own accounts are connected.</p>
           <div class="table-wrap">
             <table>
               <thead><tr><th>Component</th><th>Status</th></tr></thead>
               <tbody>
                 <tr><td>This information website</td><td><span class="tag done">Implemented</span></td></tr>
-                <tr><td>Twitch API connection (public data, app-only access)</td><td><span class="tag dev">Connection tested</span> Not yet part of the Assistant, see section 5</td></tr>
-                <tr><td>TikTok integration (Sandbox mode, read-only)</td><td><span class="tag dev">In development</span></td></tr>
-                <tr><td>AI insights using Claude</td><td><span class="tag dev">In development</span></td></tr>
-                <tr><td>Local data storage on my computer</td><td><span class="tag dev">In development</span></td></tr>
+                <tr><td>TikTok integration (Sandbox mode, read-only)</td><td><span class="tag done">In place</span> Yassitoo_ and BloodSportDK connected, see section 4</td></tr>
+                <tr><td>Twitch integration (public data of my Yassitoo channel, app-only access, read-only)</td><td><span class="tag done">In place</span> See section 5</td></tr>
+                <tr><td>AI insights using Claude</td><td><span class="tag done">In place</span> See section 6</td></tr>
+                <tr><td>Local data storage on my computer</td><td><span class="tag done">In place</span> See section 7</td></tr>
                 <tr><td>YouTube, Instagram, OBS Studio, Discord</td><td><span class="tag planned">Planned</span> Not started, see section 15</td></tr>
               </tbody>
             </table>
@@ -102,41 +102,49 @@
         <section id="whose">
           <h2>3. Whose data is processed</h2>
           <ul>
-            <li><strong>My own data:</strong> information about my accounts Yassitoo_ and BloodSportDK, their public content and statistics, and the prompts I write.</li>
+            <li><strong>My own data:</strong> information about my accounts Yassitoo_ and BloodSportDK on TikTok and my Yassitoo channel on Twitch, their public content and statistics, and the prompts I write.</li>
             <li><strong>Twitch clip creators:</strong> public information about Twitch clips of my channel includes the username of the person who created each clip (see section 5).</li>
             <li><strong>Website visitors:</strong> technical data processed by the hosting provider (section 8).</li>
           </ul>
-          <p>The TikTok permissions the Assistant requests do <strong>not</strong> give access to viewers' profiles, comment text, followers' identities or direct messages. Figures such as comment counts are totals only.</p>
+          <p>The TikTok permissions the Assistant requests, and the app-only Twitch access it uses, do <strong>not</strong> give access to viewers' profiles, comment or chat text, followers' identities or direct messages. Figures such as comment counts are totals only.</p>
         </section>
 
         <section id="tiktok">
-          <h2>4. TikTok Sandbox data <span class="tag dev">In development</span></h2>
-          <p>The Assistant is being built to connect to TikTok through TikTok's official login (OAuth) and API in <strong>Sandbox mode</strong>, TikTok's testing environment. In Sandbox mode, only TikTok accounts added as test users can authorise the app. No TikTok account is connected yet. Access will start only after I sign in with TikTok and approve the requested permissions.</p>
+          <h2>4. TikTok data <span class="tag done">In place</span></h2>
+          <p>The Assistant connects to TikTok through TikTok's official login (OAuth) and API in <strong>Sandbox mode</strong>, TikTok's testing environment. In Sandbox mode, only TikTok accounts added as test users can authorise the app. I have connected my accounts <strong>Yassitoo_</strong> (primary) and <strong>BloodSportDK</strong> by signing in with TikTok and approving the permissions below. Data is fetched only when I run a sync; nothing runs in the background.</p>
           <div class="table-wrap">
             <table>
               <thead><tr><th>TikTok permission</th><th>Data received</th><th>Purpose</th></tr></thead>
               <tbody>
-                <tr><td><code>user.info.basic</code></td><td>Account identifier (open ID), display name, profile picture</td><td>Identify which of my accounts the data belongs to</td></tr>
+                <tr><td><code>user.info.basic</code></td><td>Account identifier (open ID) and display name</td><td>Identify which of my accounts the data belongs to</td></tr>
                 <tr><td><code>user.info.profile</code></td><td>Username, bio, profile link, verification status</td><td>Show profile details in my overview</td></tr>
                 <tr><td><code>user.info.stats</code></td><td>Follower, following, like and video counts</td><td>Show and track account performance</td></tr>
-                <tr><td><code>video.list</code></td><td>My public videos and their metadata and statistics, such as title, cover image, link, publish date, views, likes, comments and shares</td><td>Analyse which content performs well</td></tr>
+                <tr><td><code>video.list</code></td><td>My public videos and their statistics: title, link, publish date, duration, views, likes, comments and shares</td><td>Analyse which content performs well</td></tr>
               </tbody>
             </table>
           </div>
-          <p>Once connected, TikTok will issue an access token and a refresh token, which let the Assistant read this data within the lifetimes TikTok sets.</p>
+          <p>Profile pictures, video cover images and the cross-app identifier (union ID) are not requested. The open ID is kept only in Windows Credential Manager, with the tokens.</p>
+          <p>TikTok issues an access token and a refresh token, which let the Assistant read this data within the lifetimes TikTok sets. When the refresh token expires (currently about every six months), I sign in again.</p>
           <p><strong>Read-only:</strong> the Assistant cannot post, edit or delete videos, comment, like, follow, send messages, or read private videos, drafts or messages.</p>
           <p>TikTok processes data under its own <a href="https://www.tiktok.com/legal/privacy-policy" rel="noopener">Privacy Policy</a>. I use TikTok data only in line with TikTok's terms and developer policies.</p>
         </section>
 
         <section id="twitch">
-          <h2>5. Twitch test data <span class="tag dev">Connection tested</span></h2>
-          <p>I have tested a connection to the official Twitch API using an <strong>app-only access token</strong> (the OAuth client credentials flow). An app-only token is not linked to anyone's Twitch login. It gives access only to <strong>public</strong> Twitch data, and it cannot read private information or act on any account.</p>
-          <p>The test made read-only requests and retrieved:</p>
-          <ul>
-            <li><strong>My public Twitch profile and channel information</strong>, such as user ID, username, display name, account type, creation date, channel description, and the current stream title, category and language; and</li>
-            <li><strong>My channel's five most recent clips</strong>, with their public details: title, link, view count, creation date, and the username of the person who created each clip.</li>
-          </ul>
-          <p><strong>Where this data went:</strong> the test was run with Claude's help (section 6), so the results were sent to Anthropic and saved in my local Claude session history. No copy was saved to any other file. Twitch features are not yet part of the Assistant. Before they are used, this policy will be updated to describe exactly what Twitch data is processed and why.</p>
+          <h2>5. Twitch data <span class="tag done">In place</span></h2>
+          <p>The Assistant reads public data about my own Twitch channel (<strong>yassitoo</strong>) through the official Twitch API, using an <strong>app-only access token</strong> (the OAuth client credentials flow). An app-only token is not linked to anyone's Twitch login. It gives access only to <strong>public</strong> Twitch data, and it cannot read private information or act on any account. Requests are read-only and are made only when I run a command; nothing runs in the background.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Data</th><th>Purpose</th></tr></thead>
+              <tbody>
+                <tr><td>My public profile and channel information: user ID, username, display name, account type, creation date, description, stream title, category, tags and language</td><td>Show my channel overview</td></tr>
+                <tr><td>Live status when I check it: live or offline, current viewer count, start time, title and category</td><td>Show whether I am live and the viewer count at that moment</td></tr>
+                <tr><td>My public videos (past broadcasts, highlights and uploads): title, date, duration, view count and link</td><td>See which streams and videos perform well, also after Twitch removes them</td></tr>
+                <tr><td>Clips of my channel: title, link, date, length, view count, game, the video they came from, and the username of the person who created each clip</td><td>Analyse which moments get clipped and how clips perform</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Followers, subscribers, chat and viewer identities are <strong>not</strong> collected. Thumbnails are not stored.</p>
+          <p><strong>Earlier test:</strong> before the integration was built, I tested the connection once with Claude's help. Those results (my public profile and five recent clips) were sent to Anthropic and are part of my Claude session history (section 12).</p>
           <p>Twitch processes data under its own <a href="https://www.twitch.tv/p/legal/privacy-notice/" rel="noopener">Privacy Notice</a>.</p>
         </section>
 
@@ -145,17 +153,20 @@
           <p>The Assistant uses <strong>Claude</strong>, an AI model made by <strong>Anthropic</strong>, through Anthropic's own apps on a personal consumer account. I do not use a separate Anthropic API account. When I work with Claude on the Assistant, the following is sent to Anthropic:</p>
           <ul>
             <li>my prompts and Claude's responses; and</li>
-            <li>any content Claude reads or retrieves to answer them, such as TikTok or Twitch profile information, content titles and statistics, including the Twitch test results in section 5.</li>
+            <li>any content Claude reads or retrieves to answer them, such as TikTok or Twitch profile information, content titles, clip creators' usernames and statistics.</li>
           </ul>
-          <p><strong>Credentials:</strong> app credentials and access tokens are kept out of the content shared with Claude. <span class="tag dev">Planned</span> This will be enforced in the Assistant's design.</p>
+          <p><strong>Credentials:</strong> app credentials and access tokens are kept out of the content shared with Claude. <span class="tag done">In place</span> Credentials are entered only in my own terminal, never through Claude, and are stored only in Windows Credential Manager. No command of the Assistant displays them, and its logs are redacted. Claude works only with sanitized statistics.</p>
           <p><strong>Anthropic's role:</strong> on a consumer account, Anthropic processes this data under its own <a href="https://www.anthropic.com/legal/consumer-terms" rel="noopener">Consumer Terms</a> and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Privacy Policy</a>, as an independent controller, not under a data processing agreement with me. Depending on account settings, Anthropic may use conversations to improve its models and may keep them for different periods, as described in those documents.</p>
           <p>Claude's output can be inaccurate. I use it as a suggestion and review it myself.</p>
         </section>
 
         <section id="local">
           <h2>7. Local storage</h2>
-          <p>The Assistant is being designed to run on my own computer. TikTok data, tokens and Assistant history will be stored <strong>locally on that computer</strong>, not on a server, in an online database, or in this website's code repository. <span class="tag dev">In development</span></p>
-          <p>Today, the only locally stored platform data is the Twitch test data in my local session history (section 5).</p>
+          <p>The Assistant runs on my own computer. TikTok and Twitch data, tokens and Assistant exports are stored <strong>locally on that computer</strong>, not on a server, in an online database, or in any code repository. <span class="tag done">In place</span></p>
+          <ul>
+            <li><strong>Data</strong> is kept in my Windows user profile (<code>%LOCALAPPDATA%\YassitooAI\tiktok</code> and <code>…\twitch</code>), outside the Assistant's code folders.</li>
+            <li><strong>App credentials and access tokens</strong> are kept only in Windows Credential Manager, protected by my Windows account.</li>
+          </ul>
           <p>Data leaves the computer only:</p>
           <ul>
             <li>as read-only requests to the TikTok and Twitch APIs; and</li>
@@ -179,7 +190,7 @@
             <table>
               <thead><tr><th>Processing</th><th>Legal basis (GDPR)</th></tr></thead>
               <tbody>
-                <tr><td>My own account data and prompts, including processing through Claude</td><td>I process my own data for my own creator activities. TikTok access is based on my authorisation of the app, which I can withdraw at any time (Art. 6(1)(a)).</td></tr>
+                <tr><td>My own account data and prompts, including processing through Claude</td><td>I process my own data for my own creator activities. TikTok access is based on my authorisation of the app, which I can withdraw at any time (Art. 6(1)(a)). Twitch data about my channel is public data about me.</td></tr>
                 <tr><td>Public usernames of Twitch clip creators</td><td>Art. 6(1)(f): legitimate interest in understanding how my channel's content is shared. Only public information is used.</td></tr>
                 <tr><td>Website hosting and security logs</td><td>Art. 6(1)(f): legitimate interest in delivering a secure website</td></tr>
               </tbody>
@@ -205,35 +216,44 @@
 
         <section id="retention">
           <h2>12. Retention and deletion</h2>
-          <h3>Current practice <span class="tag done">In place</span></h3>
-          <p>This is what happens to data today:</p>
+          <h3>TikTok <span class="tag done">In place</span></h3>
           <div class="table-wrap">
             <table>
-              <thead><tr><th>Data</th><th>Where it is kept today</th><th>Current retention</th></tr></thead>
+              <thead><tr><th>Data</th><th>Where it is kept</th><th>Retention and deletion</th></tr></thead>
               <tbody>
-                <tr><td>Twitch test data (public profile, channel information, five recent clips)</td><td>My local Claude session history</td><td>Kept. No automatic deletion has been set up yet. I can delete it manually at any time.</td></tr>
-                <tr><td>Prompts and Claude responses about the project</td><td>My local Claude session history</td><td>Kept. No automatic deletion has been set up yet.</td></tr>
-                <tr><td>TikTok data and tokens</td><td>None stored. No TikTok account is connected yet.</td><td>Not applicable</td></tr>
-                <tr><td>Conversations held by Anthropic</td><td>Anthropic</td><td>Under Anthropic's Consumer Terms and Privacy Policy, depending on account settings (section 6)</td></tr>
-                <tr><td>Website visitor logs</td><td>GitHub</td><td>Under GitHub's terms (section 8)</td></tr>
+                <tr><td>Access and refresh tokens, open ID</td><td>Windows Credential Manager</td><td>Kept until I disconnect the account. On disconnection, revoked with TikTok and deleted locally straight away.</td></tr>
+                <tr><td>Profile information and latest statistics</td><td>Local data folder</td><td>Replaced with fresh data at each sync. Deleted when I disconnect the account, at the latest within 7 days.</td></tr>
+                <tr><td>Historical statistics (for trends)</td><td>Local data folder</td><td>Kept up to 12 months, then deleted automatically. Deleted on disconnection, at the latest within 7 days.</td></tr>
+                <tr><td>Public video list and statistics</td><td>Local data folder</td><td>Updated at each sync; videos no longer public are removed. Deleted on disconnection.</td></tr>
+                <tr><td>Sandbox test data</td><td>Local data folder and Credential Manager</td><td>Deleted when Sandbox testing ends</td></tr>
               </tbody>
             </table>
           </div>
 
-          <h3>Planned deletion procedures <span class="tag dev">Planned</span></h3>
-          <p>These procedures are <strong>not yet implemented</strong>. They will be put in place before the Assistant processes real TikTok data or Twitch features are used, and this policy will be updated when they are.</p>
+          <h3>Twitch <span class="tag done">In place</span></h3>
           <div class="table-wrap">
             <table>
-              <thead><tr><th>Data</th><th>Planned procedure</th></tr></thead>
+              <thead><tr><th>Data</th><th>Where it is kept</th><th>Retention and deletion</th></tr></thead>
               <tbody>
-                <tr><td>Twitch test data in local session history</td><td>A retention period and deletion procedure will be set before Twitch features are built.</td></tr>
-                <tr><td>TikTok access and refresh tokens</td><td>Kept until I disconnect the account. On disconnection, revoked with TikTok and deleted locally straight away.</td></tr>
-                <tr><td>Profile information and latest statistics</td><td>Replaced with fresh data at each sync. Deleted within 7 days of disconnection.</td></tr>
-                <tr><td>Historical statistics (for trends)</td><td>Kept up to 12 months, then deleted. Deleted within 7 days of disconnection.</td></tr>
-                <tr><td>Assistant history (prompts and responses) stored by the Assistant</td><td>Kept up to 90 days, unless I delete it sooner</td></tr>
-                <tr><td>Local error logs</td><td>Kept up to 30 days. Logs must never contain tokens or secrets.</td></tr>
-                <tr><td>Sandbox test data</td><td>Deleted when Sandbox testing ends</td></tr>
-                <tr><td>All locally stored Assistant data, if the project is discontinued</td><td>Deleted within 30 days</td></tr>
+                <tr><td>App credentials and app access token</td><td>Windows Credential Manager</td><td>Kept until I remove the integration; then the token is revoked with Twitch and both are deleted.</td></tr>
+                <tr><td>Channel and profile information</td><td>Local data folder</td><td>Replaced with fresh data at each sync</td></tr>
+                <tr><td>Live-status checks and view-count history</td><td>Local data folder</td><td>Kept up to 12 months, then deleted automatically</td></tr>
+                <tr><td>Past broadcasts, highlights, uploads and clips (including clip creators' usernames)</td><td>Local data folder</td><td>Kept up to 12 months after Twitch last returned them, then deleted automatically</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Assistant, Claude and website <span class="tag done">In place</span></h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Data</th><th>Where it is kept</th><th>Retention and deletion</th></tr></thead>
+              <tbody>
+                <tr><td>Sanitized exports of statistics prepared for Claude</td><td>Local data folder</td><td>Kept up to 90 days, then deleted automatically</td></tr>
+                <tr><td>Local error logs</td><td>Local data folder</td><td>Kept up to 30 days, then deleted automatically. Logs are redacted and never contain tokens or secrets.</td></tr>
+                <tr><td>Prompts, Claude responses and the data shown in them, including the earlier Twitch test results</td><td>My local Claude session history</td><td>Kept under the Claude app's own settings. No separate automatic deletion is set up; I can delete sessions at any time.</td></tr>
+                <tr><td>Conversations held by Anthropic</td><td>Anthropic</td><td>Under Anthropic's Consumer Terms and Privacy Policy, depending on account settings (section 6)</td></tr>
+                <tr><td>Website visitor logs</td><td>GitHub</td><td>Under GitHub's terms (section 8)</td></tr>
+                <tr><td>All locally stored Assistant data, if the project is discontinued</td><td>Local data folder and Credential Manager</td><td>Deleted within 30 days</td></tr>
               </tbody>
             </table>
           </div>
@@ -246,10 +266,11 @@
               <thead><tr><th>Measure</th><th>Status</th></tr></thead>
               <tbody>
                 <tr><td>No credentials, tokens or account data in this website or its repository</td><td><span class="tag done">In place</span></td></tr>
-                <tr><td>Read-only API access only: the Twitch test used an app-only token for public data, and TikTok will use read-only permissions</td><td><span class="tag done">In place</span> for the Twitch test</td></tr>
-                <tr><td>App credentials and tokens kept out of source code, plain-text files and content shared with Claude, using the operating system's secure credential storage</td><td><span class="tag dev">Planned</span></td></tr>
-                <tr><td>Data and configuration files excluded from version control</td><td><span class="tag dev">Planned</span></td></tr>
-                <tr><td>All API traffic over HTTPS</td><td><span class="tag dev">Planned</span> As part of the Assistant's design</td></tr>
+                <tr><td>Read-only API access only: read-only TikTok permissions, and an app-only Twitch token for public data. The Twitch integration refuses every request except reading data and obtaining or revoking its own access token.</td><td><span class="tag done">In place</span></td></tr>
+                <tr><td>App credentials and tokens kept out of source code, plain-text files and content shared with Claude, using Windows Credential Manager</td><td><span class="tag done">In place</span></td></tr>
+                <tr><td>Data kept outside code folders; data and configuration files excluded from version control, with an automatic check that blocks commits containing credentials</td><td><span class="tag done">In place</span></td></tr>
+                <tr><td>Local logs redacted so they never contain tokens or secrets</td><td><span class="tag done">In place</span></td></tr>
+                <tr><td>All API traffic over HTTPS</td><td><span class="tag done">In place</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -274,7 +295,7 @@
 
         <section id="planned">
           <h2>15. Planned integrations</h2>
-          <p>Integrations with YouTube, Instagram, OBS Studio and Discord are <strong>planned but not started</strong>. No data is collected from these platforms. Before any of them, or Twitch features, goes live, this policy will be updated to describe exactly what data is processed and why.</p>
+          <p>Integrations with YouTube, Instagram, OBS Studio and Discord are <strong>planned but not started</strong>. No data is collected from these platforms. Twitch followers and subscribers are not collected; that would need my separate authorisation. Before any of these goes live, this policy will be updated to describe exactly what data is processed and why.</p>
         </section>
 
         <section id="changes">
